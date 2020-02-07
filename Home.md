@@ -5,8 +5,12 @@ This wiki is the public face of research into digital identity management, to he
 Add to the list of research questions and case studies through the issues page
 
 # Table of contents:
-1. Research goals and open questions
-2. Landscape analysis
-3. Initial personas for research
-4. Research methods 
-5. Interview guides 
+### Research goals and open questions
+* [Understand Identity landscape around the world](https://github.com/18F/Identity-Management/wiki/Understand-Identity-landscape-around-the-world)
+* Understand public’s perception on government validating their identity 
+* Understand the American public's sentiment towards BYO identity providers
+* Understand real-life proofing scenarios
+* Understand the value of delivering personalized citizen experiences
+
+# Initial personas for research
+# Research methods 
