@@ -7,10 +7,12 @@ Add to the list of research questions and case studies through the issues page
 # Table of contents:
 ### Research goals and open questions
 * [Understand Identity landscape around the world](https://github.com/18F/Identity-Management/wiki/Understand-Identity-landscape-around-the-world)
-* Understand public’s perception on government validating their identity 
-* Understand the American public's sentiment towards BYO identity providers
-* Understand real-life proofing scenarios
-* Understand the value of delivering personalized citizen experiences
+*  [Understand Identity landscape around the world](https://github.com/18F/Identity-Management/wiki/Understand-public%E2%80%99s-perception-on-government-validating-their-identity)
+* [Understand the American public's sentiment towards BYO identity providers](https://github.com/18F/Identity-Management/wiki/Understand-the-American-public's-sentiment-towards-BYO-identity-providers)
+* [Understand real-life proofing scenarios](https://github.com/18F/Identity-Management/wiki/Understand-real-life-proofing-scenarios)
+* [Understand the value of delivering personalized citizen experiences](https://github.com/18F/Identity-Management/wiki/Understand-the-value-of-delivering-personalized-citizen-experiences)
 
-# Initial personas for research
+# Initial personas
+*
 # Research methods 
+*
