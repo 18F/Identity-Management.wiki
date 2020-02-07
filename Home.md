@@ -2,7 +2,7 @@
 This wiki is the public face of research into digital identity management, to help TTS understand unmet needs in delivering identity management services to the United States public.
 
 # How to contribute
-Add to the list of research questions and case studies through the issues page
+Add to the list of **research questions** and **case studies** through the [issues](https://github.com/18F/Identity-Management/labels) page
 
 # Table of contents:
 ### Research goals and open questions
